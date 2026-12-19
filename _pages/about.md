@@ -39,7 +39,7 @@ If you are interested, feel free to contact me for future collaborations through
 
 [1] **Dan Luo**, Xuan Lin<sup>†</sup>, Peng Zhou, Junwen Zhu, Tengfei Ma, Xiangxiang Zeng<sup>†</sup>, and Yiping Liu<sup>†</sup>, “CryoProt: A protein pretraining framework with cross-box interactions on cryo-EM density maps,” accepted for presentation at the *15th International Conference on Learning Representations (ICLR)*, 2027. [arXiv](https://arxiv.org/abs/2606.00955).
 
-[2] Xinrui Xu, Xueer Wang, **Dan Luo**<sup>†</sup>, Sisi Yuan<sup>†</sup>, and Xuan Lin<sup>†</sup>, “A systematic evaluation of molecule generation models for *de novo* drug design: From benchmarks to practical insights,” *Journal of Chemical Information and Modeling*, vol. 66, no. 19, pp. 12254–12276, Oct. 2026. [DOI](https://doi.org/10.1021/acs.jcim.6c02405).
+[2] Xinrui Xu, Xueer Wang, **Dan Luo<sup>†</sup>**, Sisi Yuan<sup>†</sup>, and Xuan Lin<sup>†</sup>, “A systematic evaluation of molecule generation models for *de novo* drug design: From benchmarks to practical insights,” *Journal of Chemical Information and Modeling*, vol. 66, no. 19, pp. 12254–12276, Oct. 2026. [DOI](https://doi.org/10.1021/acs.jcim.6c02405).
 
 [3] Le Xu, Xi Zhang, **Dan Luo**, Ting Wang<sup>†</sup>, and Xuan Lin<sup>†</sup>, “A triple-modal contrastive learning framework with sequence, graph, and 3D features for drug–target interaction prediction,” in *Proceedings of the 22nd International Symposium on Bioinformatics Research and Applications (ISBRA)*, Macao, China, Jul. 2026, pp. 129–140. [DOI](https://doi.org/10.1007/978-981-92-3719-7_11).
 
