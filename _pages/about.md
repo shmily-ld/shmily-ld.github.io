@@ -17,40 +17,47 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-👋 Hi, I'm **Dan Luo**, a direct-entry Ph.D. student at HNU, China, passionate about **Bioinformatics** and **Deep Learning**.  
-My research focuses on **AI4Science** and **Drug Design**, leveraging advanced AI techniques to explore computational biology.
-If you are interested, feel free to contact me for future collaborations through <a href="mailto:shmily_ld@foxmail.com">Email</a> or [WeChat](../images/wechat.png).
+👋 Hi, I'm **Dan Luo**, a direct-entry Ph.D. student at HNU, China, passionate about **AI4Science**.  
+My research focuses on **Cryo-Electron Microscopy (Cryo-EM)** and **Structure-Based Drug Design (SBDD)**, leveraging advanced AI techniques to explore computational biology.
+If you are interested, feel free to contact me for future collaborations through <a href="mailto:danluo.ac@foxmail.com">Email</a> or [WeChat](../images/wechat.png).
 
 
 
 # 🔥 News
-- *2025.06*: &nbsp;🎉🎉 The paper "DynamicDTA: Drug-Target Binding Affinity Prediction Using Dynamic Descriptors and Graph Representation" as the first author was published in *Interdisciplinary Sciences: Computational Life Sciences*.
 
-- *2026.04*: &nbsp;🎉🎉 The paper "A Triple-Modal Contrastive Learning Framework with Sequence, Graph, and 3D Features for Drug–Target Interaction Prediction" as the third author was published at the *International Symposium on Bioinformatics Research and Applications (ISBRA)*.
+- *2026.12*: &nbsp;🎉🎉 Our paper was accepted at **ICLR 2027**.
 
-- *2026.09*: &nbsp;🎉🎉 The paper "A Systematic Evaluation of Molecule Generation Models for *De Novo* Drug Design: From Benchmarks to Practical Insights" as a co-corresponding author was published in *Journal of Chemical Information and Modeling*.
+- *2026.09*: &nbsp;🎉🎉 Our paper was accepted by **Journal of Chemical Information and Modeling**.
 
-- *2026.09*: &nbsp;📝 A first-author paper was submitted to *ICLR*.
+- *2026.04*: &nbsp;🎉🎉 Our paper was accepted at **ISBRA 2026**.
 
-# 📝 Publications 
-📢 Stay tuned for our latest research updates!
+- *2025.05*: &nbsp;🎉🎉 Our paper was accepted by **Interdisciplinary Sciences: Computational Life Sciences**.
 
+# 📝 Publications
+
+<sup>&#42;</sup> Corresponding author
+
+[1] **Dan Luo**, Xuan Lin<sup>&#42;</sup>, Peng Zhou, Junwen Zhu, Tengfei Ma, Xiangxiang Zeng<sup>&#42;</sup>, and Yiping Liu<sup>&#42;</sup>, “CryoProt: A protein pretraining framework with cross-box interactions on cryo-EM density maps,” accepted for presentation at the *15th International Conference on Learning Representations (ICLR)*, 2027. [arXiv](https://arxiv.org/abs/2606.00955).
+
+[2] Xinrui Xu, Xueer Wang, **Dan Luo**<sup>&#42;</sup>, Sisi Yuan<sup>&#42;</sup>, and Xuan Lin<sup>&#42;</sup>, “A systematic evaluation of molecule generation models for *de novo* drug design: From benchmarks to practical insights,” *Journal of Chemical Information and Modeling*, vol. 66, no. 19, pp. 12254–12276, Oct. 2026. [DOI](https://doi.org/10.1021/acs.jcim.6c02405).
+
+[3] Le Xu, Xi Zhang, **Dan Luo**, Ting Wang<sup>&#42;</sup>, and Xuan Lin<sup>&#42;</sup>, “A triple-modal contrastive learning framework with sequence, graph, and 3D features for drug–target interaction prediction,” in *Proceedings of the 22nd International Symposium on Bioinformatics Research and Applications (ISBRA)*, Macao, China, Jul. 2026, pp. 129–140. [DOI](https://doi.org/10.1007/978-981-92-3719-7_11).
+
+[4] **Dan Luo**, Jinyu Zhou, Le Xu, Sisi Yuan<sup>&#42;</sup>, and Xuan Lin<sup>&#42;</sup>, “DynamicDTA: Drug-target binding affinity prediction using dynamic descriptors and graph representation,” *Interdisciplinary Sciences: Computational Life Sciences*, vol. 18, no. 2, pp. 718–733, Jun. 2026. [DOI](https://doi.org/10.1007/s12539-025-00729-z).
+
+# 🎓 Education
+
+- *2022.09 – 2026.06* &nbsp; **Undergraduate Student**, Xiangtan University, China<br>
+  School of Computer Science
+
+- *2026.09 – Present* &nbsp; **Direct-entry PhD Student**, Hunan University, China<br>
+  College of Computer Science and Electronic Engineering
+
+  
 # 🏅 Honors and Awards
-- *2024.08* 💻 **Second Prize (National Level), 17th National College Student Information Security Contest**  
-- *2024.06* 💻 **Regional Awards, 17th China College Student Computer Design Competition (Central South Region)**  
-- *2025.01* 💻 **Team Leader, Mathematical Contest in Modeling (MCM), USA**  
 
-<!-- # 📖 Educations
-- *2022.09 - 2025.03 (now)*, Undergraduate, School of Computer Science, Xiangtan University, Xiangtan, 411105, China. 
+- *2025.11* &nbsp;🏆 **First Prize**, 19th “Challenge Cup” Competition
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+- *2024.08* &nbsp;🥈 **Second Prize (National Level)**, 17th National College Student Information Security Contest
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
 
-# 🌍 Visitor Map (Last 7 Days)
-<div id="clustr_globe_container" style="width: 300px; height: 300px;">
-    <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=fRwMfbkNRIsZ_Uhvitq0p42nQC8iJxS7kkTn7dirHFE"></script>
-</div>
