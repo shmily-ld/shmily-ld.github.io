@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "shmily-ld"
+title                    : "danluo"
 description              : # CV
 repository               : "shmily-ld/shmily-ld.github.io"
 google_scholar_stats_use_cdn : true
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "shmily-ld"
   avatar           : "images/me.jpg"
-  bio              : " An undergraduate student from China"
+  bio              : "A direct-entry Ph.D. student from China"
   location         : "Hunan, China"
   employer         :
   pubmed           : 
   googlescholar    : 
-  email            : "shmily_ld@foxmail.com"
+  email            : "danluo.ac@foxmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
