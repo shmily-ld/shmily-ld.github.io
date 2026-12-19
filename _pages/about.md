@@ -47,11 +47,9 @@ If you are interested, feel free to contact me for future collaborations through
 
 # 🎓 Education
 
-- *2022.09 – 2026.06* &nbsp; **Undergraduate Student**, Xiangtan University, China<br>
-  School of Computer Science
+- *2022.09 – 2026.06* &nbsp; **Undergraduate Student**, School of Computer Science, Xiangtan University, China
 
-- *2026.09 – Present* &nbsp; **Direct-entry PhD Student**, Hunan University, China<br>
-  College of Computer Science and Electronic Engineering
+- *2026.09 – Present* &nbsp; **Direct-entry PhD Student**, College of Computer Science and Electronic Engineering, Hunan University, China
 
   
 # 🏅 Honors and Awards
