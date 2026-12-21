@@ -19,7 +19,9 @@ redirect_from:
 
 # 🎓 About Me
 
-👋 Hi, I'm **Dan Luo**, a direct-entry Ph.D. student at HNU, China, passionate about **AI4Science**. My research focuses on **Cryo-Electron Microscopy (Cryo-EM)** and **Structure-Based Drug Design (SBDD)**, leveraging advanced AI techniques to explore computational biology. If you are interested, feel free to contact me for future collaborations through <a href="mailto:danluo.ac@foxmail.com">Email</a> or [WeChat](../images/wechat.png).
+👋 Hi, I'm **Dan Luo**, a direct-entry Ph.D. student at HNU, China, passionate about **AI4Science**.
+My research focuses on **Cryo-Electron Microscopy (Cryo-EM)** and **Structure-Based Drug Design (SBDD)**, leveraging advanced AI techniques to explore computational biology.
+If you are interested, feel free to contact me for future collaborations through <a href="mailto:danluo.ac@foxmail.com">Email</a> or [WeChat](../images/wechat.png).
 
 
 
